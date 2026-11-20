@@ -1,0 +1,34 @@
+{
+ "region": "경북 포항시 남구 효자동",
+ "nameEn": "Pohang University of Science and Technology",
+ "added": "2026-10-24T16:30",
+ "rank": 14,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "UIDUK",
+   "campus": "위덕대학교",
+   "km": 3.3
+  },
+  {
+   "code": "SUNLIN",
+   "campus": "선린대학교",
+   "km": 8.2
+  },
+  {
+   "code": "POHANG",
+   "campus": "포항대학교",
+   "km": 11.1
+  },
+  {
+   "code": "HANDONG",
+   "campus": "한동대학교",
+   "km": 11.3
+  },
+  {
+   "code": "DGU-WISE",
+   "campus": "동국대학교 WISE캠퍼스",
+   "km": 20.8
+  }
+ ]
+}
